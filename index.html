@@ -4,308 +4,202 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Maison Rose — Thoughtfully Yours</title>
+<title>Peachy – A Little Happiness</title>
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
 
 <style>
-:root {
-    --pink: #e9b7bd;
-    --blush: #f8e9e7;
-    --cream: #fffaf6;
-    --peach: #f2d7c9;
-    --dark: #45383a;
-    --muted: #978487;
-}
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
-    background: var(--cream);
-    color: var(--dark);
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Quicksand', sans-serif;
+    background: #fff8f5;
+    color: #654b50;
 }
-
-/* NAVIGATION */
 
 nav {
-    height: 85px;
-    padding: 0 9%;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    border-bottom: 1px solid #f0e5e2;
+    align-items: center;
+    padding: 25px 9%;
 }
 
 .logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 27px;
-    letter-spacing: 1px;
+    font-family: 'Pacifico', cursive;
+    font-size: 28px;
+    color: #ef91a8;
 }
 
-.nav-links {
-    display: flex;
-    gap: 35px;
-}
-
-.nav-links a {
+nav a {
     text-decoration: none;
-    color: var(--muted);
-    font-size: 13px;
-    transition: .3s;
+    color: #80656b;
+    margin-left: 25px;
+    font-weight: 600;
 }
 
-.nav-links a:hover {
-    color: var(--dark);
+nav a:hover {
+    color: #ef91a8;
 }
-
-/* HERO */
 
 .hero {
-    min-height: 690px;
-    padding: 80px 9%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    min-height: 75vh;
+    display: flex;
     align-items: center;
-    gap: 65px;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 40px;
 }
 
-.eyebrow {
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    color: #bb898f;
-    font-size: 10px;
+.hero-content {
+    max-width: 520px;
+}
+
+.tag {
+    display: inline-block;
+    background: #ffe3e9;
+    color: #dc829a;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 13px;
     font-weight: 700;
 }
 
-.hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-weight: 400;
-    font-size: clamp(48px, 6vw, 75px);
-    line-height: 1.12;
+h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.15;
     margin: 25px 0;
 }
 
-.hero h1 em {
-    color: #c98f97;
-    font-weight: 400;
+h1 span {
+    color: #ed91a8;
 }
 
 .hero p {
-    max-width: 420px;
-    color: var(--muted);
-    font-size: 14px;
-    line-height: 2;
-    margin-bottom: 35px;
+    line-height: 1.8;
+    color: #927a7e;
+    font-size: 16px;
+    margin-bottom: 30px;
 }
 
-.button {
+.btn {
     display: inline-block;
-    background: var(--dark);
+    background: #ef9bb0;
     color: white;
-    padding: 16px 29px;
     text-decoration: none;
-    font-size: 12px;
-    letter-spacing: .5px;
-    transition: .3s;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px #f4c4ce;
+    transition: 0.3s;
 }
 
-.button:hover {
-    background: #b98189;
-    transform: translateY(-3px);
+.btn:hover {
+    transform: translateY(-4px);
+    background: #e77e9a;
 }
 
-.hero-image {
-    height: 480px;
-    background:
-      linear-gradient(145deg, #f5dcd5, #e8c2bf 55%, #e8d4c4);
+.hero-art {
+    width: 350px;
+    height: 350px;
+    flex-shrink: 0;
+    border-radius: 45% 55% 60% 40%;
+    background: linear-gradient(135deg, #ffdce5, #ffeccc);
     display: flex;
     align-items: center;
     justify-content: center;
-    position: relative;
-    overflow: hidden;
+    font-size: 130px;
+    box-shadow: 15px 20px 50px #f5dce0;
+    animation: float 4s ease-in-out infinite;
 }
 
-.hero-image::before {
-    content: "";
-    position: absolute;
-    width: 290px;
-    height: 390px;
-    background: #f9efea;
-    border-radius: 150px 150px 5px 5px;
-    bottom: -75px;
-    opacity: .6;
+@keyframes float {
+    50% { transform: translateY(-15px) rotate(3deg); }
 }
 
-.image-text {
-    position: relative;
-    font-family: 'Playfair Display', serif;
-    font-size: 35px;
-    color: #9d7277;
-    letter-spacing: 3px;
-}
-
-/* INTRO */
-
-.intro {
-    background: var(--blush);
+.features {
+    padding: 70px 10%;
     text-align: center;
-    padding: 100px 20px;
+    background: #fff0f2;
 }
 
-.intro h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 42px;
-    font-weight: 400;
-    margin: 20px auto;
+.features h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
 }
 
-.intro p {
-    max-width: 480px;
-    margin: auto;
-    color: var(--muted);
-    font-size: 14px;
-    line-height: 2;
-}
-
-/* COLLECTION */
-
-.collection {
-    padding: 100px 9%;
-}
-
-.section-heading {
-    display: flex;
-    align-items: end;
-    justify-content: space-between;
+.features > p {
+    color: #a1888d;
     margin-bottom: 40px;
 }
 
-.section-heading h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 38px;
-    font-weight: 400;
-}
-
-.section-heading a {
-    font-size: 12px;
-    text-decoration: none;
-    color: #ad7d83;
-}
-
-.grid {
+.cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
-.item-image {
-    height: 300px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Playfair Display', serif;
-    font-size: 24px;
-    color: #926d70;
-    transition: .4s;
+.card {
+    background: #fffaf8;
+    padding: 35px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
 }
 
-.item:nth-child(1) .item-image {
-    background: #f0d8d3;
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px #f2dce0;
 }
 
-.item:nth-child(2) .item-image {
-    background: #eee1d3;
+.card .emoji {
+    font-size: 42px;
+    margin-bottom: 15px;
 }
 
-.item:nth-child(3) .item-image {
-    background: #ead8d9;
+.card h3 {
+    margin-bottom: 12px;
 }
 
-.item-image:hover {
-    filter: brightness(.96);
+.card p {
+    color: #9b8589;
+    line-height: 1.7;
+    font-size: 14px;
 }
-
-.item h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 20px;
-    font-weight: 400;
-    margin-top: 18px;
-}
-
-.item p {
-    font-size: 12px;
-    color: var(--muted);
-    margin-top: 7px;
-}
-
-/* FOOTER */
 
 footer {
-    background: #493c3d;
-    color: #fffaf6;
-    padding: 65px 9%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    text-align: center;
+    padding: 30px;
+    color: #b18e96;
+    font-size: 13px;
 }
-
-footer h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 30px;
-    font-weight: 400;
-}
-
-footer p {
-    font-size: 11px;
-    color: #d5bfc0;
-}
-
-/* RESPONSIVE */
 
 @media(max-width: 750px) {
     nav {
-        padding: 0 6%;
+        padding: 20px 6%;
     }
 
-    .nav-links {
-        gap: 14px;
-    }
-
-    .nav-links a {
-        font-size: 11px;
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
     }
 
     .hero {
-        grid-template-columns: 1fr;
-        padding: 55px 7%;
-        gap: 40px;
-    }
-
-    .hero-image {
-        height: 350px;
-    }
-
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    .section-heading h2 {
-        font-size: 30px;
-    }
-
-    footer {
-        flex-direction: column;
-        gap: 20px;
+        flex-direction: column-reverse;
         text-align: center;
+        padding: 45px 7%;
+    }
+
+    .hero-art {
+        width: 230px;
+        height: 230px;
+        font-size: 90px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
     }
 }
 </style>
@@ -314,79 +208,61 @@ footer p {
 <body>
 
 <nav>
-    <div class="logo">maison rose.</div>
-    <div class="nav-links">
+    <div class="logo">ICE for the Algorithm</div>
+    <div>
         <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#collection">Collection</a>
+        <a href="#features">About</a>
+        <a href="#contact">Contact</a>
     </div>
 </nav>
 
 <section class="hero" id="home">
-    <div>
-        <span class="eyebrow">A softer kind of everyday</span>
-
-        <h1>Beauty in the <em>little</em> things.</h1>
-
+    <div class="hero-content">
+        <span class="tag">✿ A LITTLE BIT OF MAGIC</span>
+        <h1> <span>Understanding</span> the Real-World <span>Impact</span> 
+          of Algorithmic Predictions using <span>Human</span>-Generated Data</h1>
         <p>
-            A thoughtful space for beautiful details,
-            everyday inspiration, and the things
-            that make life feel a little more special.
+            Welcome to your happy little corner of the internet.
+            A place filled with sweet moments, beautiful ideas,
+            and everyday inspiration.
         </p>
-
-        <a href="#collection" class="button">
-            DISCOVER MORE →
-        </a>
+        <a href="#features" class="btn">Explore more ♡</a>
     </div>
 
-    <div class="hero-image">
-        <div class="image-text">MAISON ROSE</div>
+    <div class="hero-art">
+        🌷
     </div>
 </section>
 
-<section class="intro" id="about">
-    <span class="eyebrow">OUR PHILOSOPHY</span>
-    <h2>Simple things, thoughtfully done.</h2>
-    <p>
-        We believe that elegance doesn't need to be complicated.
-        It's found in subtle details, warm colors,
-        and moments worth remembering.
-    </p>
-</section>
+<section class="features" id="features">
+    <h2>Little things we love ♡</h2>
+    <p>Because happiness lives in the little details.</p>
 
-<section class="collection" id="collection">
-
-    <div class="section-heading">
-        <h2>Explore our world.</h2>
-        <a href="#contact">VIEW ALL →</a>
-    </div>
-
-    <div class="grid">
-
-        <div class="item">
-            <div class="item-image">01 / EDIT</div>
-            <h3>The Everyday Edit</h3>
-            <p>Little details that make a difference.</p>
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">🌸</div>
+            <h3>Stay Blooming</h3>
+            <p>Grow at your own pace and embrace every little moment.</p>
         </div>
 
-        <div class="item">
-            <div class="item-image">02 / STYLE</div>
-            <h3>Inspired Living</h3>
-            <p>Thoughtful ideas for everyday life.</p>
+        <div class="card">
+            <div class="emoji">☁️</div>
+            <h3>Dream Big</h3>
+            <p>Keep your dreams sweet, your mind open, and your heart happy.</p>
         </div>
 
-        <div class="item">
-            <div class="item-image">03 / NOTES</div>
-            <h3>Our Journal</h3>
-            <p>Stories, inspiration and everything in between.</p>
+        <div class="card">
+            <div class="emoji">🧸</div>
+            <h3>Be Yourself</h3>
+            <p>Your uniqueness is your magic. Never stop being you.</p>
         </div>
-
     </div>
 </section>
 
 <footer id="contact">
-    <h2>maison rose.</h2>
-    <p>Made with intention. © 2026</p>
+    Made with ♡ and a little sprinkle of magic ✨
+    <br><br>
+    © 2026 Peachy. All rights reserved.
 </footer>
 
 </body>
